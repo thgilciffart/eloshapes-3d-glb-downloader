@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+python-venv/
+mice_3d_models*/
+.env
